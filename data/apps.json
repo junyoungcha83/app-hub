@@ -106,6 +106,13 @@
   "cat": "공부·아이"
  },
  {
+  "id": "world-history-map",
+  "name": "세계 역사 지도",
+  "url": "https://junyoungcha83.github.io/world-history-map/",
+  "icon": "https://junyoungcha83.github.io/world-history-map/assets/icon-192.png",
+  "cat": "공부·아이"
+ },
+ {
   "id": "game-world",
   "name": "게임 월드",
   "url": "https://junyoungcha83.github.io/game-world/",

@@ -197,13 +197,6 @@
   "cat": "여행·바깥"
  },
  {
-  "id": "flight-deals",
-  "name": "항공특가",
-  "url": "https://junyoungcha83.github.io/flight-deals/",
-  "icon": "https://junyoungcha83.github.io/flight-deals/assets/icon.svg",
-  "cat": "여행·바깥"
- },
- {
   "id": "fukuoka-beppu-trip",
   "name": "후쿠오카·벳푸 여행",
   "url": "https://junyoungcha83.github.io/fukuoka-beppu-trip/",

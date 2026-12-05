@@ -209,5 +209,12 @@
   "url": "https://junyoungcha83.github.io/fukuoka-beppu-trip/",
   "icon": "https://junyoungcha83.github.io/fukuoka-beppu-trip/assets/icon.svg",
   "cat": "여행·바깥"
+ },
+ {
+  "id": "world-travel",
+  "name": "세계여행",
+  "url": "https://junyoungcha83.github.io/world-travel/",
+  "icon": "https://junyoungcha83.github.io/world-travel/assets/icon-192.png",
+  "cat": "여행·바깥"
  }
 ]

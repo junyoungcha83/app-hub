@@ -12,7 +12,7 @@ const APPS = [
   ['game-world', G + 'game-world/', '게임·재미'], ['funfun', G + 'funfun/', '게임·재미'], ['fifa-guide', G + 'fifa-guide/', '게임·재미'], ['video-grid', G + 'video-grid/', '게임·재미'],
   ['article-search', G + 'article-search/', '일·돈'], ['blog-writer', G + 'blog-writer/', '일·돈'], ['briefing', G + 'briefing/', '일·돈'], ['corp-setup-guide', G + 'corp-setup-guide/', '일·돈'],
   ['stock-paper-dash', 'https://stock-paper-dash.pages.dev/', '일·돈'], ['realestate-auction', 'https://realestate-auction-myauction.junyoung-cha83.workers.dev/', '일·돈'], ['jido-finder', 'https://jido-finder.pages.dev/', '일·돈'],
-  ['camping-finder', G + 'camping-finder/', '여행·바깥'], ['flight-deals', G + 'flight-deals/', '여행·바깥'], ['fukuoka-beppu-trip', G + 'fukuoka-beppu-trip/', '여행·바깥'],
+  ['camping-finder', G + 'camping-finder/', '여행·바깥'], ['flight-deals', G + 'flight-deals/', '여행·바깥'], ['fukuoka-beppu-trip', G + 'fukuoka-beppu-trip/', '여행·바깥'], ['world-travel', G + 'world-travel/', '여행·바깥'],
 ];
 const BRAVE = new Set(['origami']); // 안드로이드에서 Brave 로 열 앱(기본값, 설정에서 앱마다 바꿀 수 있음)
 const NAMES = { 'realestate-auction': '경매 사건 목록', 'stock-paper-dash': '페이퍼 트레이딩', 'my-ai-secretary': 'AI 비서' };

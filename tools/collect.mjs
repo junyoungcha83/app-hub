@@ -8,7 +8,7 @@ const APPS = [
   ['family-chart', G + 'family-chart/', '생활·집안'], ['family-schedule', G + 'family-schedule/', '생활·집안'], ['fuel-mate', G + 'fuel-mate/', '생활·집안'],
   ['book-collection', G + 'book-collection/', '생활·집안'], ['my-ai-secretary', 'https://my-ai-secretary.junyoung-cha83.workers.dev/', '생활·집안'],
   ['seungho-dict', G + 'seungho-dict/', '공부·아이'], ['hanja-study', G + 'hanja-study/', '공부·아이'], ['quiz-world', G + 'quiz-world/', '공부·아이'],
-  ['school-timetable', G + 'school-timetable/', '공부·아이'], ['card-atlas', G + 'card-atlas/', '공부·아이'], ['origami', G + 'origami/', '공부·아이'], ['soccer-lineup', G + 'soccer-lineup/', '공부·아이'], ['world-history-map', G + 'world-history-map/', '공부·아이'],
+  ['school-timetable', G + 'school-timetable/', '공부·아이'], ['card-atlas', G + 'card-atlas/', '공부·아이'], ['origami', G + 'origami/', '공부·아이'], ['soccer-lineup', G + 'soccer-lineup/', '공부·아이'], ['world-history-map', G + 'world-history-map/', '공부·아이'], ['baekseo', G + 'baekseo/', '공부·아이'],
   ['game-world', G + 'game-world/', '게임·재미'], ['funfun', G + 'funfun/', '게임·재미'], ['fifa-guide', G + 'fifa-guide/', '게임·재미'], ['video-grid', G + 'video-grid/', '게임·재미'],
   ['article-search', G + 'article-search/', '일·돈'], ['blog-writer', G + 'blog-writer/', '일·돈'], ['briefing', G + 'briefing/', '일·돈'], ['corp-setup-guide', G + 'corp-setup-guide/', '일·돈'],
   ['stock-paper-dash', 'https://stock-paper-dash.pages.dev/', '일·돈'], ['realestate-auction', 'https://realestate-auction-myauction.junyoung-cha83.workers.dev/', '일·돈'], ['jido-finder', 'https://jido-finder.pages.dev/', '일·돈'],

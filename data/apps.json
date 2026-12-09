@@ -113,6 +113,13 @@
   "cat": "공부·아이"
  },
  {
+  "id": "baekseo",
+  "name": "백서",
+  "url": "https://junyoungcha83.github.io/baekseo/",
+  "icon": "https://junyoungcha83.github.io/baekseo/assets/icon-192.png",
+  "cat": "공부·아이"
+ },
+ {
   "id": "game-world",
   "name": "게임 월드",
   "url": "https://junyoungcha83.github.io/game-world/",

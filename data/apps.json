@@ -216,5 +216,12 @@
   "url": "https://junyoungcha83.github.io/world-travel/",
   "icon": "https://junyoungcha83.github.io/world-travel/assets/icon-192.png",
   "cat": "여행·바깥"
+ },
+ {
+  "id": "my-fitting",
+  "name": "나의 피팅",
+  "url": "https://junyoungcha83.github.io/my-fitting/",
+  "icon": "https://junyoungcha83.github.io/my-fitting/assets/icon-192.png",
+  "cat": "etc"
  }
 ]

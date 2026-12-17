@@ -27,7 +27,8 @@ const save = () => { try { localStorage.setItem('app-hub', JSON.stringify(ST)); 
 function apps() {
   return BASE.map((a) => {
     const m = ST.meta[a.id] || {};
-    const cat = m.cat && ST.cats.includes(m.cat) ? m.cat : ST.cats.includes(a.cat) ? a.cat : (ST.cats[0] || '미분류');
+    const ci = (x) => ST.cats.find((c) => c.toLowerCase() === String(x || '').toLowerCase());   // 'etc'·'ETC' 처럼 대소문자만 다른 분류도 같은 것으로
+    const cat = m.cat && ST.cats.includes(m.cat) ? m.cat : ci(a.cat) || (ST.cats[0] || '미분류');
     return { ...a, url: m.url ?? a.url, brave: m.brave ?? !!a.brave, desc: m.desc || '', ownColor: m.color || '', color: m.color || ST.catColors[cat] || '', cat };
   });
 }

@@ -218,6 +218,13 @@
   "cat": "여행·바깥"
  },
  {
+  "id": "fest",
+  "name": "행사",
+  "url": "https://junyoungcha83.github.io/fest/",
+  "icon": "https://junyoungcha83.github.io/fest/assets/icon-192.png",
+  "cat": "여행·바깥"
+ },
+ {
   "id": "my-fitting",
   "name": "나의 피팅",
   "url": "https://junyoungcha83.github.io/my-fitting/",
